@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+models/*.pt
+models/*.pth
+models/*.onnx
+
+data/raw/
+data/processed/
+
+.ipynb_checkpoints/

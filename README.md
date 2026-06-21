@@ -52,7 +52,7 @@ pip install -r requirements.txt
 ## Menjalankan Aplikasi
 
 ```bash
-python main.py
+python src\main.py
 ```
 
 Tekan `q` pada jendela kamera untuk keluar dari aplikasi.
